@@ -1,0 +1,8 @@
+{
+  "name": "MoveWise",
+  "description": "Privacy-first, locality-intelligent accommodation trust platform for students and professionals.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
